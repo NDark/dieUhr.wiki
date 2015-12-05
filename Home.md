@@ -10,12 +10,16 @@ https://www.ego4u.com/en/cram-up/vocabulary/time
 
 # Download apk
 
-## v1.0: https://drive.google.com/file/d/0B7kXgAPcvMWDX1ZrSjctTVVOTGc/view?usp=sharing
+## v1.0: 
 
-# The title page
-# The main page of clock operation, information menu.
+https://drive.google.com/file/d/0B7kXgAPcvMWDX1ZrSjctTVVOTGc/view?usp=sharing
 
-## v1.1: https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/view?usp=sharing
+The title 1. page
+1. The main page of clock operation, information menu.
+
+## v1.1: 
+
+https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/view?usp=sharing
 
 1. modify version to 1.1
 1. change resolution of picture to reduce loading time.
