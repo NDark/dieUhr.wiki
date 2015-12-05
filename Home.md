@@ -14,7 +14,7 @@ https://www.ego4u.com/en/cram-up/vocabulary/time
 
 https://drive.google.com/file/d/0B7kXgAPcvMWDX1ZrSjctTVVOTGc/view?usp=sharing
 
-The title 1. page
+1. The title page
 1. The main page of clock operation, information menu.
 
 ## v1.1: 
