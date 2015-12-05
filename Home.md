@@ -4,6 +4,10 @@ Welcome to the dieUhr wiki!
 ![Imgur](http://i.imgur.com/uxOLkNz.jpg)
 ![Imgur](http://i.imgur.com/yiuwWE4.jpg)
 
+# Privacy Policy
+
+https://github.com/NDark/dieUhr/wiki/privacypolicy
+
 # Reference
 
 https://www.ego4u.com/en/cram-up/vocabulary/time
