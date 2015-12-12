@@ -1,8 +1,8 @@
 Welcome to the dieUhr wiki!
 
-![Imgur](http://i.imgur.com/Ke6MXAn.jpg)
-![Imgur](http://i.imgur.com/uxOLkNz.jpg)
-![Imgur](http://i.imgur.com/yiuwWE4.jpg)
+![Imgur](http://i.imgur.com/2F6PcNu.jpg)
+![Imgur](http://i.imgur.com/XkR2H9S.jpg)
+![Imgur](http://i.imgur.com/LthUPy8.jpg)
 
 # Privacy Policy
 
