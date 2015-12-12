@@ -39,3 +39,15 @@ https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/view?usp=sharing
 
 
 
+
+## v1.2: 
+
+https://drive.google.com/file/d/0B7kXgAPcvMWDalFDQXl5YXY4R2M/view?usp=sharing
+
+1. Modify version.txt to 1.2.
+1. Fix text of Reset Button.
+1. Fix the error of lower case in Hour(digital and traditional deutsch).
+1. Fix an error between eins and ein.
+1. Adjust the block region of information menu.
+
+
