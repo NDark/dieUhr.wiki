@@ -1,4 +1,9 @@
-Welcome to the dieUhr wiki!
+Welcome to the dieUhr
+
+# Download Link
+
+1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
+1. iOS App Store: (in review)
 
 ![Imgur](http://i.imgur.com/2F6PcNu.jpg)
 ![Imgur](http://i.imgur.com/XkR2H9S.jpg)
