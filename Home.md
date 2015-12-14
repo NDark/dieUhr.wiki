@@ -21,14 +21,14 @@ https://www.ego4u.com/en/cram-up/vocabulary/time
 
 ## v1.0: 
 
-https://drive.google.com/file/d/0B7kXgAPcvMWDX1ZrSjctTVVOTGc/view?usp=sharing
+download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDX1ZrSjctTVVOTGc/view?usp=sharing
 
 1. The title page
 1. The main page of clock operation, information menu.
 
 ## v1.1: 
 
-https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/view?usp=sharing
+download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/view?usp=sharing
 
 1. modify version to 1.1
 1. change resolution of picture to reduce loading time.
@@ -47,7 +47,7 @@ https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/view?usp=sharing
 
 ## v1.2: 
 
-https://drive.google.com/file/d/0B7kXgAPcvMWDalFDQXl5YXY4R2M/view?usp=sharing
+download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDalFDQXl5YXY4R2M/view?usp=sharing
 
 1. Modify version.txt to 1.2.
 1. Fix text of Reset Button.
