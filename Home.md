@@ -1,9 +1,24 @@
 Welcome to the dieUhr
 
+各位好，我是NDark，遊戲程式，同時也是德語學習者。
+
+日前在德語家教課時剛好學到有關傳統的時間念法，在課後作業之餘，我突然覺得這很適合做成一個App，能印證我的學習成果，又同時能提供一個德語教學的工具。
+
+於是乎 "die Uhr" 這個App就誕生了。第一個版本只花了一個晚上三個小時。經過了兩個測試版本的除錯時間（截至目前為止大約花費十五個小時），1.2 版已經發布在 App Store 及 Play Market。
+
+目前這個應用程式僅提供傳統時間的念法，還算是一個簡單功能的App，主要適用對象是德語家教老師，及德語學習者，用來協助課堂上的講解。另外英文及繁體中文的部分僅作為輔助德文還不熟稔的使用者對照之用。
+
+
+希望各位不吝提供想法，也許未來有機會可以再加入其他德語學習的互動功能。
+
+感謝家教老師 Marcus ( #1LI0ajSM (Deutsch) ) 熱情的提供我文本內容，及不厭其煩地協助勘誤。
+
+補充：在傳統的念法部分，不同地區出身的德語看法似乎也有歧異，所以我目前只留下共同同意的部分。未來再以補充的方式加入。
+
 # Download Link
 
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
-1. iOS App Store: https://itunes.apple.com/app/die-uhr/id1063018346
+1. iOS App Store: https://itunes.apple.com/app/id1063018346
 
 ![Imgur](http://i.imgur.com/2F6PcNu.jpg)
 ![Imgur](http://i.imgur.com/XkR2H9S.jpg)
