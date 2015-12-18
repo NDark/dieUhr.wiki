@@ -15,10 +15,12 @@ Welcome to the dieUhr
 
 補充：在傳統的念法部分，不同地區出身的德語看法似乎也有歧異，所以我目前只留下共同同意的部分。未來再以補充的方式加入。
 
-# Download Link
+# Download Links
 
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 1. iOS App Store: https://itunes.apple.com/app/id1063018346
+
+# Screen Shots
 
 ![Imgur](http://i.imgur.com/2F6PcNu.jpg)
 ![Imgur](http://i.imgur.com/XkR2H9S.jpg)
