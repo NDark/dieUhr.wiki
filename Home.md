@@ -3,7 +3,7 @@ Welcome to the dieUhr
 # Download Link
 
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
-1. iOS App Store: (in review)
+1. iOS App Store: https://itunes.apple.com/app/die-uhr/id1063018346
 
 ![Imgur](http://i.imgur.com/2F6PcNu.jpg)
 ![Imgur](http://i.imgur.com/XkR2H9S.jpg)
