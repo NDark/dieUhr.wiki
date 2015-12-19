@@ -1,4 +1,26 @@
-Welcome to the dieUhr
+# Introduction to the die Uhr ( as an order of English, 繁體中文 )
+
+Hello visitors,
+
+I'm NDark, a programmer, meanwhile a German learner.
+
+After I studied traditional German time expression in tutoring course, I found it's good to be an App., which proves my understanding of tutoring, and provides a tool for teachers and students.
+
+Therefore, "die Uhr" appears. The prototype of it takes only one night (3 hours), and after two version debug ( totally 15 hours now ), the version 1.2 has published on App Store and Play Market.
+
+Currently this App. only provides traditional German time expression, and still simple. Target audience of it are German tutoring teachers and students, to assist the teaching in the course. BTW, English and Traditional Chinese are only used to support those students who don't know German enough yet.
+
+Here are the download link:
+iOS App Store: https://itunes.apple.com/app/id1063018346
+Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
+
+If you have opinions, feel free to reply to me, and possibly we will add more German language interactive features in the future.
+
+Acknowledge to tutor teacher Marcus Breit ( #1LI0ajSM (Deutsch) ) who provided me contents, and helped debug this App. consistently.
+
+P.S. : I found there are disagreements in some expressions, therefore I currently leave those common parts. In the future versions, those expression may be add as appendices.
+
+
 
 各位好，我是NDark，遊戲程式，同時也是德語學習者。
 
@@ -15,7 +37,7 @@ Welcome to the dieUhr
 
 補充：在傳統的念法部分，不同地區出身的德語看法似乎也有歧異，所以我目前只留下共同同意的部分。未來再以補充的方式加入。
 
-# Download Links
+# Download Links (下載連結)
 
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 1. iOS App Store: https://itunes.apple.com/app/id1063018346
