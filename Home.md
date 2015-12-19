@@ -61,7 +61,7 @@ Herunterladen und Kommentieren Sie bitte.
 Danke schön an mein lehrer Marcus ( #1LI0ajSM (Deutsch) ).
 
 
-# (下載連結)
+# Download link (下載連結)
 
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 1. iOS App Store: https://itunes.apple.com/app/id1063018346
