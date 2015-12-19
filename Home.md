@@ -18,7 +18,7 @@ Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieu
 
 If you have opinions, feel free to reply to me, and possibly we will add more German language interactive features in the future.
 
-Acknowledge to tutor teacher Marcus Breit ( #1LI0ajSM (Deutsch) ) who provided me contents, and helped debug this App. consistently.
+Acknowledge to tutor teacher Marcus ( #1LI0ajSM (Deutsch) ) who provided me contents, and helped debug this App. consistently.
 
 P.S. : I found there are disagreements in some expressions, therefore I currently leave those common parts. In the future versions, those expression may be add as appendices.
 
