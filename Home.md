@@ -1,4 +1,6 @@
-# Introduction to the die Uhr ( as an order of English, 繁體中文 )
+# Introduction to the die Uhr 
+
+( as an order of English, 繁體中文 )
 
 Hello visitors,
 
