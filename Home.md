@@ -1,6 +1,6 @@
 # Introduction to the die Uhr 
 
-( as an order of English, 繁體中文 )
+( as an order of English, 繁體中文, Deutsch )
 
 Hello visitors,
 
@@ -39,10 +39,26 @@ P.S. : I found there are disagreements in some expressions, therefore I currentl
 
 補充：在傳統的念法部分，不同地區出身的德語看法似乎也有歧異，所以我目前只留下共同同意的部分。未來再以補充的方式加入。
 
-# Download Links (下載連結)
+
+# (下載連結)
 
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 1. iOS App Store: https://itunes.apple.com/app/id1063018346
+
+
+Hello, 
+Ich heiße NDark, ein programierer und ein Deutsch lerner.
+
+Weil ich lerne die traditionelle Deutsche Uhrzeit, ich habe meine erste App. `die Uhr` für Deutsch lehrer und lerner gemacht.
+
+Diese app sollte am besten als Ergänzung im Rahmen eines Deutschunterrichtes benutzt werden. Sie unterstützt dich dabei die traditionelle Deutsche Uhrzeit richtig zu üben.
+
+Herunterladen und Kommentieren Sie bitte.
+
+1. iOS App Store: https://itunes.apple.com/app/id1063018346
+1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
+
+Danke schön an mein lehrer Marcus ( #1LI0ajSM (Deutsch) ).
 
 # Screen Shots
 
