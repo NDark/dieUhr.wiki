@@ -13,8 +13,8 @@ Therefore, "die Uhr" appears. The prototype of it takes only one night (3 hours)
 Currently this App. only provides traditional German time expression, and still simple. Target audience of it are German tutoring teachers and students, to assist the teaching in the course. BTW, English and Traditional Chinese are only used to support those students who don't know German enough yet.
 
 Here are the download link:
-iOS App Store: https://itunes.apple.com/app/id1063018346
-Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
+1. iOS App Store: https://itunes.apple.com/app/id1063018346
+1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 
 If you have opinions, feel free to reply to me, and possibly we will add more German language interactive features in the future.
 
@@ -22,7 +22,7 @@ Acknowledge to tutor teacher Marcus ( #1LI0ajSM (Deutsch) ) who provided me cont
 
 P.S. : I found there are disagreements in some expressions, therefore I currently leave those common parts. In the future versions, those expression may be add as appendices.
 
-
+---
 
 各位好，我是NDark，遊戲程式，同時也是德語學習者。
 
@@ -39,12 +39,12 @@ P.S. : I found there are disagreements in some expressions, therefore I currentl
 
 補充：在傳統的念法部分，不同地區出身的德語看法似乎也有歧異，所以我目前只留下共同同意的部分。未來再以補充的方式加入。
 
-
-# (下載連結)
+(下載連結)
 
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 1. iOS App Store: https://itunes.apple.com/app/id1063018346
 
+---
 
 Hello, 
 Ich heiße NDark, ein programierer und ein Deutsch lerner.
@@ -59,6 +59,13 @@ Herunterladen und Kommentieren Sie bitte.
 1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 
 Danke schön an mein lehrer Marcus ( #1LI0ajSM (Deutsch) ).
+
+
+# (下載連結)
+
+1. Google Play Market: https://play.google.com/store/apps/details?id=org.ndark.dieuhr
+1. iOS App Store: https://itunes.apple.com/app/id1063018346
+
 
 # Screen Shots
 
