@@ -48,7 +48,8 @@ P.S. : I found there are disagreements in some expressions, therefore I currentl
 
 ---
 
-Hello, 
+Hallo, 
+
 Ich heiße NDark, ein programierer und ein Deutsch lerner.
 
 Weil ich lerne die traditionelle Deutsche Uhrzeit, ich habe meine erste App. `die Uhr` für Deutsch lehrer und lerner gemacht.
