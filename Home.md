@@ -123,3 +123,10 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDalFDQXl5YXY4R2M/
 1. Adjust the block region of information menu.
 
 
+## v1.3
+
+download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/view?usp=sharing
+
+1. Modify a texture of Clock to correct position of each number.
+1. Add a enhancement a "Eins" for "Ein Uhr".
+
