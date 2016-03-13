@@ -130,3 +130,26 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/
 1. Modify a texture of Clock to correct position of each number.
 1. Add a enhancement a "Eins" for "Ein Uhr".
 
+## v1.4
+
+1. add checking minute 1 at CalculateString_Deutsch_DigitalMode()
+1. add checking minute 1 at CalculateString_Deutsch()
+1. update icon
+
+## 1.5 (External Test Version)
+
+1. add example sentences.
+
+## 1.6
+
+1. add example sentences for the clock system.
+1. fix lower case of zurucksetzen.
+1. fix the glitch when cross 0:00.
+1. fix an error of hour will jump after reset clock.
+
+## 1.7
+
+1. really fix the error the hour hand of clock will jump back after reseting clock.
+
+
+
