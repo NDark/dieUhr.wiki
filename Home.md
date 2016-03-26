@@ -159,3 +159,14 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/
 1. fix an error that example sentences didn't update when switching clock mode and digital mode.
 1. fix an error of redundent 0 when 20 30 40 50 at chinese
 
+## 2.0
+
+1. add scroll bar for the topic Location
+1. make camera parameter different for different modes of Location
+1. make arrow up and down be incremental.
+1. switch functionality of arrow up and down.
+1. modify parameter of moving speed of scroll answer to 10
+1. reduce the secs of waiting examples to 3.
+1. fix an error of animation of Acknowledge.
+1. fix several grammar errors
+1. update some pictures
