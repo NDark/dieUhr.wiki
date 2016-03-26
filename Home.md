@@ -151,5 +151,11 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/
 
 1. really fix the error the hour hand of clock will jump back after reseting clock.
 
+## 1.8
 
+1. Add a location mode.
+1. Add an acknowledge scene.
+1. fix an error that chinese didn't handle hour over 12 at CalculateString_TraditionalChinese()
+1. fix an error that example sentences didn't update when switching clock mode and digital mode.
+1. fix an error of redundent 0 when 20 30 40 50 at chinese
 
