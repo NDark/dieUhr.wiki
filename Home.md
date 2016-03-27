@@ -80,24 +80,22 @@ https://github.com/NDark/dieUhr/wiki/UpdateHistory
 1. update some pictures
 
 
-# The major update since v1.0
+# The major update since v1.0 自從第一版後的重大更新
 
-1. Add an acknowledge page.
-1. Add a Location scenario.
+1. Add an acknowledge page. 新增感謝頁面。
+1. Add a Location scenario. 新增交通方向的主題。
 
-## Clock
+## Clock 時間描述主題
 
-1. Add a reset button.
-1. Add a digital mode.
-1. Add example sentences.
-1. Fix an error that the clock will glitch when move crossing 0:00.
-1. Fix an error of the hour hand will jump after reseting clock.
-1. Fix an error that when 12:45, 13 shall not be showed.
-1. Fix an error for lower case in hour.
-1. Fix an error for correct eins and ein Uhr, minute ein
-1. Fix the lower case of zurucksetzen.
-1. Fix an error that traditional Chinese didn't handle hour over 12.
-1. Fix an error that example sentences didn't update when switching modes.
-1. Fix an error of redundent 0 when 20 30 40 50 at traditional Chinese language
-1. Fix several grammar errors
+1. Add a reset button. 新增還原按鈕。
+1. Add a digital mode. 新增數位念法。
+1. Add example sentences. 新增範例句。
+1. Fix an error that the clock will glitch when move crossing 0:00. 修正跨越零分會導致小時跳動的錯誤。
+1. Fix an error that when 12:45, 13 shall not be showed. 修正十二點四十五分的顯示錯誤。
+1. Fix an error for lower case in hour. 修正小時的大小寫問題。
+1. Fix an error for correct eins and ein Uhr, minute ein. 修正一點及一分的文法錯誤。
+1. Fix an error that traditional Chinese didn't handle hour over 12. 修正繁體中文沒有考慮到超過十二點的錯誤。
+1. Fix an error of redundent 0 when 20 30 40 50 at traditional Chinese language. 修正繁體中文在二十分等的贅字。
+1. Fix several grammar errors. 修正數個文法錯誤。
+
 
