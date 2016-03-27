@@ -78,3 +78,26 @@ https://github.com/NDark/dieUhr/wiki/UpdateHistory
 1. fix an error of animation of Acknowledge.
 1. fix several grammar errors
 1. update some pictures
+
+
+# The major update since v1.0
+
+1. Add an acknowledge page.
+1. Add a Location scenario.
+
+## Clock
+
+1. Add a reset button.
+1. Add a digital mode.
+1. Add example sentences.
+1. Fix an error that the clock will glitch when move crossing 0:00.
+1. Fix an error of the hour hand will jump after reseting clock.
+1. Fix an error that when 12:45, 13 shall not be showed.
+1. Fix an error for lower case in hour.
+1. Fix an error for correct eins and ein Uhr, minute ein
+1. Fix the lower case of zurucksetzen.
+1. Fix an error that traditional Chinese didn't handle hour over 12.
+1. Fix an error that example sentences didn't update when switching modes.
+1. Fix an error of redundent 0 when 20 30 40 50 at traditional Chinese language
+1. Fix several grammar errors
+
