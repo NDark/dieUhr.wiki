@@ -7,7 +7,7 @@ Hello visitors,
 
 I'm NDark, a programmer, meanwhile a German learner.
 
-Along with my learning path, This app. "die Uhr" has new update since 2015 Nov. finally. Beside of traditional German time expression, we have direction and location now.
+Along with my learning path, This app. "die Uhr" has new update since 2015 Nov. finally. Beside of traditional German time expression, we have direction and location now. (ex. Turn left at street. )
 
 Acknowledge to my tutors Marcus ( #1LI0ajSM ) and Paula ( #1MKoVAb1 ) who provided me contents, and helped debuging this App. continuously.
 
@@ -18,7 +18,7 @@ The target audience of it are German tutors and students, to assist the teaching
 各位好，我是NDark，遊戲程式，同時也是德語學習者。
 
 德語學習永不止息，die Uhr 這款 App. 自從2015年11月以來也終於有重大改版。
-除了原先的"傳統時間念法"之外，在2.0加上了關於"交通方向"的主題：如何描述要怎麼走的情境。
+除了原先的"傳統時間念法"之外，在2.0加上了關於"交通方向"的主題：如何描述要怎麼走的情境。(例如：路口請右轉)
 
 感謝家教老師 Marcus ( #1LI0ajSM ) 及 Paula ( #1MKoVAb1 ) 提供文本，及協助勘誤。
 
@@ -30,7 +30,7 @@ Hallo,
 
 Ich heiße NDark, ein programierer und ein Deutsch lerner.
 
-Meine erste App. ,`die Uhr` hat upgedatet. Jetzt hat sie beide die Uhrzeiten und Richtungsangaben auf Deutsch.
+Meine erste App. ,`die Uhr` hat upgedatet. Jetzt hat sie beide die Uhrzeiten und Richtungsangaben auf Deutsch. ( z.B. In Straße biegst du links ab. )
 
 Vielen danke an meine lehrer Marcus ( #1LI0ajSM ) und Paula ( #1MKoVAb1 ) für die Beratung.
 
