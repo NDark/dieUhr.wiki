@@ -121,7 +121,25 @@ https://github.com/NDark/dieUhr/wiki/UpdateHistory
 1. make sure the tv textures will not be random repeatly
 1. modify texture setting to improve performance
 
+## 3.0
 
+1. modify the background color of topic Ort, Where, and Clock.
+
+Topic where
+
+1. modify the size of touch mode.
+1. modify 2nd dativ and akkusativ after zwischen
+1. add , in front of bitte.
+1. make legen sie with akkusative of fussball.
+1. refine example sentences.
+
+
+# The major update since v2.0 自從2.0版後的重大更新
+
+1. add topic "where"
+1. really fix the error of ein und eins as h:59 and h:29 , h:31.
+1. modify texture setting to improve performance
+1. modify the background color of topic Ort, Where, and Clock.
 
 
 
