@@ -8,13 +8,13 @@ Hello visitors,
 
 I'm NDark, a programmer, meanwhile a German learner.
 
-Along with my learning path, This app. "die Uhr" has another new update since 2015 Nov. finally. Beside of traditional German expression for time and traffic direction, we have location expresstion now. 
+Along with my learning path, This app. "die Uhr" has another new update since 2015 Nov.. Beside of German expression for time and traffic direction, we have location expression now. 
 
 Topic of time is at about A1.1. (ex. Er kauft um halb Drei.)
 Topic of traffic direction is at A1.2. (ex. Biegen Sie dort rechts ab.)
-Topic of location is at A1.2. (ex. Der Hund ist unter dem Tisch.)
+Topic of location is also at A1.2. (ex. Der Hund ist unter dem Tisch.)
 
-Acknowledge to my tutors Marcus ( #1LI0ajSM ) and Paula ( #1MKoVAb1 ) who provided me contents, and helped debuging this App. continuously.
+Acknowledge to my tutors Marcus ( #1LI0ajSM ) and Paula ( #1MKoVAb1 ) who provided me contents, and helped debugging this App. continuously.
 
 The target audience of this app are German tutors and students, to assist the teaching in the course.
 
@@ -25,9 +25,9 @@ The target audience of this app are German tutors and students, to assist the te
 德語學習永不止息，die Uhr 這款 App. 自從2015年11月以來也有第二次改版。
 除了原先的"傳統時間念法"，"交通方向"之外，在 3.0 加上了"位置"的主題。
 
-傳統時間念法大概是在 A1.1。 (例如： Er kauft um halb Drei ein.)
-交通方向則是在 A1.2. (例如： Biegen Sie dort rechts ab.)
-位置則是接著交通的後面 A1.2. (例如： Der Hund ist unter dem Tisch.)
+傳統時間念法大概是在 A1.1。 (例句： Er kauft um halb Drei ein.)
+交通方向則是在 A1.2. (例句： Biegen Sie dort rechts ab.)
+位置則是接著交通的後面 A1.2. (例句： Der Hund ist unter dem Tisch.)
 
 感謝家教老師 Marcus ( #1LI0ajSM ) 及 Paula ( #1MKoVAb1 ) 提供文本，及協助勘誤。
 
@@ -39,17 +39,17 @@ Hallo,
 
 Ich heiße NDark, ein programierer und ein Deutsch lerner.
 
-Meine erste App. ,`die Uhr` hat upgedatet. Jetzt hat sie beide die Uhrzeiten, Richtungsangaben, und die Ortsangaben auf Deutsch. 
+Meine erste App. ,`die Uhr` hat upgedatet. Jetzt hat sie die Uhrzeiten, die Richtungsangaben, und die Ortsangaben auf Deutsch. 
 
-die traditionelle Deutsche Uhrzeit ist in A1.1. (z.B. Er kauft um halb Drei.)
-die Richtungsangaben ist in A1.2. (z.B. Biegen Sie dort rechts ab.)
-die Ortsangaben ist in A1.2. (z.B. Der Hund ist unter dem Tisch.)
+Die traditionelle Deutsche Uhrzeit ist in A1.1. (z.B. Er kauft um halb Drei.)
+Die Richtungsangaben ist in A1.2. (z.B. Biegen Sie dort rechts ab.)
+Die Ortsangaben ist auch in A1.2. (z.B. Der Hund ist unter dem Tisch.)
 
 Vielen danke an meine lehrer Marcus ( #1LI0ajSM ) und Paula ( #1MKoVAb1 ) für die Beratung.
 
-Hinweis: `die Uhr` ist für Deutsch lehrer und lerner in Deutschunterrichtes.
+Hinweis: `die Uhr` ist für Deutsch die Lehrer und die Lerner in die Deutschunterrichtes.
 
-Kommentieren Sie bitte.
+Bitte kommentieren Sie.
 
 # Download link (下載連結)
 
