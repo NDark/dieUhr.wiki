@@ -39,11 +39,11 @@ Hallo,
 
 Ich heiße NDark, ein programierer und ein Deutsch lerner.
 
-Meine erste App. ,`die Uhr` hat upgedatet. Jetzt hat sie beide die Uhrzeiten und Richtungsangaben auf Deutsch. 
+Meine erste App. ,`die Uhr` hat upgedatet. Jetzt hat sie beide die Uhrzeiten, Richtungsangaben, und die Ortsangaben auf Deutsch. 
 
-die traditionelle Deutsche Uhrzeit ist A1.1. (z.B. Er kauft um halb Drei.)
-die Richtungsangaben ist A1.2. (z.B. Biegen Sie dort rechts ab.)
-die Ortsangaben ist A1.2. (z.B. Der Hund ist unter dem Tisch.)
+die traditionelle Deutsche Uhrzeit ist in A1.1. (z.B. Er kauft um halb Drei.)
+die Richtungsangaben ist in A1.2. (z.B. Biegen Sie dort rechts ab.)
+die Ortsangaben ist in A1.2. (z.B. Der Hund ist unter dem Tisch.)
 
 Vielen danke an meine lehrer Marcus ( #1LI0ajSM ) und Paula ( #1MKoVAb1 ) für die Beratung.
 
