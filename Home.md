@@ -88,6 +88,10 @@ https://www.ego4u.com/en/cram-up/vocabulary/time
 
 https://github.com/NDark/dieUhr/wiki/Introduction1.0
 
+# Introduction 2.0
+
+https://github.com/NDark/dieUhr/wiki/Introduction2.0
+
 # Update history
 
 https://github.com/NDark/dieUhr/wiki/UpdateHistory
