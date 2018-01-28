@@ -111,3 +111,22 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/
 1. modify the neben position to the right.
 1. make sure the tv textures will not be random repeatly
 1. modify texture setting to improve performance
+
+
+
+
+# 3.0
+
+1. Add topic "where".
+1. Really fix the error of ein und eins as h:59 and h:29 , h:31.
+1. Modify texture setting to improve performance.
+1. Modify the background color of topic Ort, Where, and Clock.
+
+# 3.1
+
+# Update examples of WhereExample_Zwischen to mark Akkusativ and Dativ.
+# Replace Bitte legen Sie.
+
+# 3.3
+
+# Several graphics user interfaces has been updated.
