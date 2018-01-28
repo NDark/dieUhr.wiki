@@ -108,21 +108,25 @@
 
 
 
-
 # 3.0
 
-1. Add topic "where".
-1. Really fix the error of ein und eins as h:59 and h:29 , h:31.
-1. Modify texture setting to improve performance.
-1. Modify the background color of topic Ort, Where, and Clock.
+1. modify the background color of topic Ort, Where, and Clock.
+
+Topic where
+
+1. modify the size of touch mode.
+1. modify 2nd dativ and akkusativ after zwischen
+1. add , in front of bitte.
+1. make legen sie with akkusative of fussball.
+1. refine example sentences.
 
 # 3.1
 
-. Update examples of WhereExample_Zwischen to mark Akkusativ and Dativ.
-. Replace Bitte legen Sie.
+1. Update examples of WhereExample_Zwischen to mark Akkusativ and Dativ.
+1. Replace Bitte legen Sie.
 
 # 3.3
 
 download apk link: https://drive.google.com/open?id=10vdCyPx-K5o7RcOReu0YuMUKkqU3VXDd
 
-. Several graphics user interfaces has been updated.
+1. Several graphics user interfaces has been updated.
