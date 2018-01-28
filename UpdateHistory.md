@@ -3,14 +3,10 @@
 
 ## v1.0: 
 
-download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDX1ZrSjctTVVOTGc/view?usp=sharing
-
 1. The title page
 1. The main page of clock operation, information menu.
 
 ## v1.1: 
-
-download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/view?usp=sharing
 
 1. modify version to 1.1
 1. change resolution of picture to reduce loading time.
@@ -29,7 +25,6 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDZjkxYWpFeVFabE0/
 
 ## v1.2: 
 
-download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDalFDQXl5YXY4R2M/view?usp=sharing
 
 1. Modify version.txt to 1.2.
 1. Fix text of Reset Button.
@@ -40,7 +35,6 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDalFDQXl5YXY4R2M/
 
 ## v1.3
 
-download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/view?usp=sharing
 
 1. Modify a texture of Clock to correct position of each number.
 1. Add a enhancement a "Eins" for "Ein Uhr".
