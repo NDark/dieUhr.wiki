@@ -60,9 +60,9 @@ https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 
 # Screen Shots
 
-![Imgur](http://i.imgur.com/myspFTf.jpg)
-![Imgur](http://i.imgur.com/XmK0FcP.jpg)
-![Imgur](http://i.imgur.com/0OTRmXq.jpg)
+![Imgur](https://i.imgur.com/V48U8CI.jpg)
+![Imgur](https://i.imgur.com/ppZdUqx.jpg)
+![Imgur](https://i.imgur.com/k7wURBi.jpg)
 
 
 
