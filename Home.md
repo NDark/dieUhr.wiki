@@ -96,24 +96,9 @@ https://github.com/NDark/dieUhr/wiki/Introduction2.0
 
 https://github.com/NDark/dieUhr/wiki/UpdateHistory
 
-## 3.0
-
-1. modify the background color of topic Ort, Where, and Clock.
-
-Topic where
-
-1. modify the size of touch mode.
-1. modify 2nd dativ and akkusativ after zwischen
-1. add , in front of bitte.
-1. make legen sie with akkusative of fussball.
-1. refine example sentences.
+# 3.3
 
 
-# The major update since v2.0 自從2.0版後的重大更新
-
-1. Add topic "where". 新增在哪裡的主題。
-1. Really fix the error of ein und eins as h:59 and h:29 , h:31. 修正幾個一分的文法錯誤。
-1. Modify texture setting to improve performance. 修改貼圖設定改進效能。
-1. Modify the background color of topic Ort, Where, and Clock. 修改各主題的背景顏色。
+. Several graphics user interfaces has been updated.
 
 
