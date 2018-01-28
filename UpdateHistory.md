@@ -129,4 +129,6 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/
 
 # 3.3
 
+download apk link: https://drive.google.com/open?id=10vdCyPx-K5o7RcOReu0YuMUKkqU3VXDd
+
 . Several graphics user interfaces has been updated.
