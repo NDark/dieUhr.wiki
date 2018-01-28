@@ -98,7 +98,6 @@ https://github.com/NDark/dieUhr/wiki/UpdateHistory
 
 # 3.3
 
-
-. Several graphics user interfaces has been updated.
+1. Several graphics user interfaces has been updated.
 
 
