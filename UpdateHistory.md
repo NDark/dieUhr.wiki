@@ -124,9 +124,9 @@ download apk link: https://drive.google.com/file/d/0B7kXgAPcvMWDbHp4MjJMWU1tVE0/
 
 # 3.1
 
-# Update examples of WhereExample_Zwischen to mark Akkusativ and Dativ.
-# Replace Bitte legen Sie.
+. Update examples of WhereExample_Zwischen to mark Akkusativ and Dativ.
+. Replace Bitte legen Sie.
 
 # 3.3
 
-# Several graphics user interfaces has been updated.
+. Several graphics user interfaces has been updated.
