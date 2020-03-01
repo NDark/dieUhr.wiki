@@ -130,3 +130,7 @@ Topic where
 download apk link: https://drive.google.com/open?id=10vdCyPx-K5o7RcOReu0YuMUKkqU3VXDd
 
 1. Several graphics user interfaces has been updated.
+
+# 3.5
+
+1. Modify UI layout to fit resolutions of new models of cellphone.
