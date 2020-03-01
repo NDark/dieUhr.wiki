@@ -96,10 +96,6 @@ https://github.com/NDark/dieUhr/wiki/Introduction2.0
 
 https://github.com/NDark/dieUhr/wiki/UpdateHistory
 
-# 3.3
-
-1. Several graphics user interfaces has been updated.
-
 # 3.5
 
 1. Modify UI layout to fit resolutions of new models of cellphone.
