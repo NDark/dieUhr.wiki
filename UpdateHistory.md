@@ -134,3 +134,8 @@ download apk link: https://drive.google.com/open?id=10vdCyPx-K5o7RcOReu0YuMUKkqU
 # 3.5
 
 1. Modify UI layout to fit resolutions of new models of cellphone.
+
+# 3.10
+
+1. support 64bit device.
+1. add description of themes.
