@@ -65,15 +65,17 @@ https://play.google.com/store/apps/details?id=org.ndark.dieuhr
 ![Imgur](https://i.imgur.com/k7wURBi.jpg)
 
 
+# What's new on 3.10
 
-# The major update since v2.0 自從2.0版後的重大更新
+1. support 64bit device.
+1. add description of themes.
+
+# The major update on v3.0 3.0版後的重大更新
 
 1. Add topic "where". 新增在哪裡的主題。
 1. Really fix the error of ein und eins as h:59 and h:29 , h:31. 修正幾個一分的文法錯誤。
 1. Modify texture setting to improve performance. 修改貼圖設定改進效能。
 1. Modify the background color of topic Ort, Where, and Clock. 修改各主題的背景顏色。
-
-
 
 
 # Privacy Policy
@@ -96,12 +98,5 @@ https://github.com/NDark/dieUhr/wiki/Introduction2.0
 
 https://github.com/NDark/dieUhr/wiki/UpdateHistory
 
-# 3.5
 
-1. Modify UI layout to fit resolutions of new models of cellphone.
-
-# 3.10
-
-1. support 64bit device.
-1. add description of themes.
 
