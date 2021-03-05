@@ -99,3 +99,9 @@ https://github.com/NDark/dieUhr/wiki/UpdateHistory
 # 3.5
 
 1. Modify UI layout to fit resolutions of new models of cellphone.
+
+# 3.10
+
+1. support 64bit device.
+1. add description of themes.
+
