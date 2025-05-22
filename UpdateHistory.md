@@ -139,3 +139,12 @@ download apk link: https://drive.google.com/open?id=10vdCyPx-K5o7RcOReu0YuMUKkqU
 
 1. support 64bit device.
 1. add description of themes.
+
+# 3.20
+
+1. Modified some localization of Polish.
+1. Fixed a platform compatibility issue.
+1. Updated title icons.
+
+
+
