@@ -10,3 +10,5 @@ Currently, we don't collect any your information, please use this app with comfo
 Willkommen zur Datenschutzerklärung von "die Uhr"
 
 Derzeit sammeln wir keine Ihrer Informationen. Verwenden Sie diese App mit Komfort.
+
+Witamy w polityce prywatności „die Uhr”. Obecnie nie gromadzimy żadnych Twoich danych, korzystaj z tej aplikacji komfortowo.
