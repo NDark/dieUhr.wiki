@@ -150,6 +150,12 @@ download apk link: https://drive.google.com/open?id=10vdCyPx-K5o7RcOReu0YuMUKkqU
 
 1. Add topic "Body".
 
+# 4.2
+
+. Added Polish support for Location.
+. Modified a localization of example sentence.
+. Updated button icon for Location.
+. Updated textures for Location.
 
 
 
